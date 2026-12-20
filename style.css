@@ -178,6 +178,10 @@ h3 {
    font-style: italic;
 }
 
+.redText2 {
+   color: #a86f00;
+}
+
 .welcomeSection .welcomeParagraghs {
    margin-top: 1rem;
    font-family: 'Roboto', sans-serif;
@@ -234,7 +238,7 @@ h3 {
 
 .foodItem {
    transition: all 0.4s ease;
-   background-color: white;
+   background-color: #f9f9ff;
 }
 
 .foodItem:hover {
@@ -286,6 +290,7 @@ h3 {
 
 .foodContent p {
    padding-top: 1rem;
+   transition: .5s;
 }
 
 /* ------ RESERVATION SECTION ------ */
@@ -326,8 +331,79 @@ h3 {
    cursor: pointer;
 }
 
-.reserveBtn:hover{
+.reserveBtn:hover {
    color: #ffb606;
    background: transparent;
    border: 1px solid #ffb606;
+}
+
+/* ------ SPECIAL DISHES SECTION ------ */
+
+.specialDishesArea {
+   padding: 130px 0;
+}
+
+.specialDishesArea .sectionTop{
+   text-align: center;
+   margin-bottom: 100px;
+}
+
+.specialDishesTopParagragh{
+   margin-top: 10px;
+   font-style: italic;
+   font-size: 14px;
+}
+
+.specialDishesArea h2 {
+   color: #131230;
+   font-style: inherit;
+   position: relative;
+}
+
+.specialDishesArea h2::after {
+   content: "";
+   position: absolute;
+   top: 45px;
+   left: 90px;
+   width: 200px;
+   height: 1px;
+   background: #131230;
+}
+
+.dishesText {
+   padding-left: 90px;
+}
+
+.dishesText .specialDishParagragh {
+   margin: 20px 0;
+   font-size: 14px;
+   line-height: 1.4;
+}
+
+.dishesText .cost {
+   font-size: 30px;
+   display: block;
+   margin-bottom: 20px;
+}
+
+.dishesText .bookTable {
+   color: black;
+   text-transform: uppercase;
+   font-size: 14px;
+   font-weight: 500;
+   cursor: pointer;
+}
+
+.dishesText .bookTable:hover i {
+   color: #a86f00;
+   transform: translateX(4px);
+}
+
+.dishesText .bookTable i {
+   margin-left: 10px;
+   transition: all 0.4s ease;
+}
+
+.specialDishesImage img{
+   max-width: 100%;
 }
