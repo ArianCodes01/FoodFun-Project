@@ -7,6 +7,7 @@
    <link rel="stylesheet" href="style.css">
    <link rel="stylesheet" href="./responsive.css">
    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css">
    <title>FoodFun Project</title>
 </head>
 
@@ -233,7 +234,7 @@
                dishes
             </h3>
 
-            <p class="specialDishesTopParagragh">Two plates the kitchen is proud of this season.</p>
+            <p class="topParagragh">Two plates the kitchen is proud of this season.</p>
          </div>
 
          <div class="row align-center space-between">
@@ -277,6 +278,119 @@
          </div>
       </div>
    </section>
+
+   <section class="customerSlider">
+
+      <div class="overlay"></div>
+      <div class="container">
+         <div class="sectionTop">
+            <h3>
+               Customer
+               <span class="yellowText">says</span>
+            </h3>
+
+            <p class="topParagragh">Kind words from the people who eat here every week.</p>
+         </div>
+
+         <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+
+               <div class="swiper-slide">
+                  <div class="slide">
+                     <div class="leftRight">
+                        <div class="customerImg">
+                           <span class="avatar">ML</span>
+                        </div>
+                        <div class="customerText">
+                           <h5 class="sliderName">Maya Lindqvist</h5>
+                           <span>Saturday brunch regular</span>
+                           <p class="sliderDesc">The eggs and avocado toast are the reason we come back every weekend.
+                              Everything
+                              arrives hot, the staff remember our order and the coffee never runs out.</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="swiper-slide">
+                  <div class="slide">
+                     <div class="leftRight">
+                        <div class="customerImg">
+                           <span class="avatar">DO</span>
+                        </div>
+                        <div class="customerText">
+                           <h5 class="sliderName">Daniel Okafor</h5>
+                           <span>Lunch with the team</span>
+                           <p class="sliderDesc">We booked a long table for eight on a Thursday and nobody was rushed.
+                              The
+                              burger was the best I have had this year, and the bean salad kept the vegetarians happy.
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="swiper-slide">
+                  <div class="slide">
+                     <div class="leftRight">
+                        <div class="customerImg">
+                           <span class="avatar">PR</span>
+                        </div>
+                        <div class="customerText">
+                           <h5 class="sliderName">Priya Raman</h5>
+                           <span>Date-night diner</span>
+                           <p class="sliderDesc">Candlelit corner table, a lemon rosemary chicken that fell off the bone
+                              and a berry pancake to share. We have already booked next month.</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="swiper-slide">
+                  <div class="slide">
+                     <div class="leftRight">
+                        <div class="customerImg">
+                           <span class="avatar">TB</span>
+                        </div>
+                        <div class="customerText">
+                           <h5 class="sliderName">Tomas Beck</h5>
+                           <span>Neighbourhood local</span>
+                           <p class="sliderDesc">Fair prices, generous plates and a kitchen that cares. I stop in after
+                              work most Fridays, and the chef always has something new to try.</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+            </div>
+            <div class="swiper-pagination"></div>
+         </div>
+      </div>
+   </section>
+
+   <!-- Swiper JS -->
+   <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+   <!-- Initialize Swiper -->
+   <script>
+      var swiper = new Swiper(".mySwiper", {
+         slidesPerView: 1,
+         spaceBetween: 30,
+         loop: true,
+         speed: 1000,
+
+         pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+         },
+
+         breakpoints: {
+            992: {
+               slidesPerView: 2,
+            },
+         },
+      });
+   </script>
 
    <script src="./app.js"></script>
 </body>

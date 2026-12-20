@@ -343,12 +343,12 @@ h3 {
    padding: 130px 0;
 }
 
-.specialDishesArea .sectionTop{
+.specialDishesArea .sectionTop {
    text-align: center;
    margin-bottom: 100px;
 }
 
-.specialDishesTopParagragh{
+.topParagragh {
    margin-top: 10px;
    font-style: italic;
    font-size: 14px;
@@ -404,6 +404,117 @@ h3 {
    transition: all 0.4s ease;
 }
 
-.specialDishesImage img{
+.specialDishesImage img {
    max-width: 100%;
+}
+
+/* ------ CUSTOMER SLIDER SECTION ------ */
+
+.customerSlider {
+   padding: 130px 0 200px;
+   background-image: url(./images/testimonial-bg.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   position: relative;
+   z-index: 1;
+}
+
+.customerSlider .overlay {
+   position: absolute;
+   inset: 0;
+   background-color: rgba(0, 0, 0, 0.8);
+   z-index: -1;
+}
+
+.customerSlider .sectionTop {
+   text-align: center;
+   margin-bottom: 100px;
+}
+
+.customerSlider .sectionTop h3,
+p {
+   color: white;
+}
+
+.mySwiper{
+   padding: 0 20px;
+}
+
+.slide {
+   background: white;
+   background-image: url(./images/quote.png);
+   background-repeat: no-repeat;
+   background-position: top right;
+   padding: 30px;
+   border-radius: 3px;
+}
+
+.slide:hover .sliderName {
+   color: #a86f00;
+}
+
+.leftRight {
+   display: flex;
+   gap: 30px;
+}
+
+.customerImg .avatar {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-shrink: 0;
+   width: 100px;
+   height: 100px;
+   border-radius: 50%;
+   background: #ffb606;
+   color: #131230;
+   font-family: 'Playfair Display', serif;
+   font-size: 32px;
+   font-weight: 700;
+}
+
+.sliderName {
+   transition: all 0.3s ease;
+}
+
+.customerText span {
+   font-size: 14px;
+   font-style: italic;
+   display: block;
+   margin: 10px 0 25px 0;
+}
+
+.customerText .sliderDesc {
+   color: #6e6e6e;
+   font-size: 14px;
+   line-height: 1.5;
+}
+
+.customerSlider .swiper {
+   padding-bottom: 70px;
+}
+
+.customerSlider .swiper-pagination {
+   bottom: 0;
+}
+
+.customerSlider .swiper-pagination-bullet {
+   width: 20px;
+   height: 5px;
+   border-radius: 5px;
+   background-color: #fff;
+   opacity: 1;
+   margin: 0 7px !important;
+}
+
+.customerSlider .swiper-pagination-bullet-active {
+   background-color: #ffb606;
+}
+
+@media (max-width: 992px) {
+   .customerSlider .container {
+      padding-left: 20px;
+      padding-right: 20px;
+   }
 }
