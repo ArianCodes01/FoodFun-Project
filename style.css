@@ -7,6 +7,10 @@ body {
    font-family: 'roboto', sans-serif;
 }
 
+section{
+   padding: 130px 0;
+}
+
 .yellowText {
    color: #ffb606;
 }
@@ -165,10 +169,6 @@ h3 {
 
 /* ------ WELCOME SECTION ------ */
 
-.welcomeSection {
-   padding-top: 130px;
-}
-
 .welcomeSection .leftImage img {
    max-width: 440px;
 }
@@ -214,7 +214,6 @@ h3 {
 /* ------ ORDER FOOD SECTION ------ */
 
 .orderFoodSection {
-   padding: 130px 0;
    background-image: url(./images/orderFoodSectionBg.png);
    background-repeat: no-repeat;
    background-position: top right;
@@ -229,58 +228,58 @@ h3 {
    font-size: 14px;
 }
 
-.topDesc {
+.orderFoodSection .topDesc {
    margin-top: 1rem;
    max-width: 350px;
    line-height: 1.6;
    margin-bottom: 60px;
 }
 
-.foodItem {
+.orderFoodSection .foodItem {
    transition: all 0.4s ease;
    background-color: #f9f9ff;
 }
 
-.foodItem:hover {
+.orderFoodSection .foodItem:hover {
    background-color: #ffb606 !important;
 }
 
-.foodItem:hover .name {
+.orderFoodSection .foodItem:hover .name {
    color: black;
 }
 
-.foodItem:hover .cost {
+.orderFoodSection .foodItem:hover .cost {
    color: black;
 }
 
-.foodItem:hover .foodDesc {
+.orderFoodSection .foodItem:hover .foodDesc {
    color: black;
 }
 
-.foodItem:hover .foodImg img {
+.orderFoodSection .foodItem:hover .foodImg img {
    transform: scale(1.1);
 }
 
-.foodImg {
+.orderFoodSection .foodImg {
    overflow: hidden;
 }
 
-.foodImg img {
+.orderFoodSection .foodImg img {
    transition: all 0.4s ease;
    width: 100%;
    height: 100%;
 }
 
-.foodContent {
+.orderFoodSection .foodContent {
    padding: 30px;
 }
 
-.nameAndMoney {
+.orderFoodSection .nameAndMoney {
    display: flex;
    justify-content: space-between;
 }
 
-.cost {
+.orderFoodSection .cost {
    color: #a86f00;
    font-family: 'Roboto', sans-serif;
    font-size: 20px;
@@ -288,7 +287,7 @@ h3 {
    transition: .5s;
 }
 
-.foodContent p {
+.orderFoodSection .foodContent p {
    padding-top: 1rem;
    transition: .5s;
 }
@@ -296,7 +295,6 @@ h3 {
 /* ------ RESERVATION SECTION ------ */
 
 .reservationArea {
-   padding: 130px 0;
    background-image: url(./images/reservationBg.avif);
    background-repeat: no-repeat;
    background-position: center;
@@ -338,10 +336,6 @@ h3 {
 }
 
 /* ------ SPECIAL DISHES SECTION ------ */
-
-.specialDishesArea {
-   padding: 130px 0;
-}
 
 .specialDishesArea .sectionTop {
    text-align: center;
@@ -386,7 +380,7 @@ h3 {
    margin-bottom: 20px;
 }
 
-.dishesText .bookTable {
+.textAndArrow {
    color: black;
    text-transform: uppercase;
    font-size: 14px;
@@ -394,14 +388,14 @@ h3 {
    cursor: pointer;
 }
 
-.dishesText .bookTable:hover i {
-   color: #a86f00;
-   transform: translateX(4px);
+.textAndArrow i {
+   margin-left: 0.3rem;
+   transition: all 0.4s ease;
 }
 
-.dishesText .bookTable i {
-   margin-left: 10px;
-   transition: all 0.4s ease;
+.textAndArrow:hover i {
+   color: #a86f00;
+   transform: translateX(4px);
 }
 
 .specialDishesImage img {
@@ -432,12 +426,15 @@ h3 {
    margin-bottom: 100px;
 }
 
-.customerSlider .sectionTop h3,
-p {
+.customerSlider .sectionTop h3 {
    color: white;
 }
 
-.mySwiper{
+.customerSlider .sectionTop p {
+   color: white;
+}
+
+.mySwiper {
    padding: 0 20px;
 }
 
@@ -517,4 +514,44 @@ p {
       padding-left: 20px;
       padding-right: 20px;
    }
+}
+
+/* ------ FOOD UPDATE SECTION ------ */
+
+.foodUpdateArea .sectionTop {
+   text-align: center;
+   margin-bottom: 70px;
+}
+
+.foodItem .foodImg img {
+   width: 100%;
+}
+
+.foodItem:hover .foodContent{
+   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.foodContent {
+   padding: 40px 30px;
+   background: rgb(249, 249, 255);
+   transition: all 0.4s ease;
+}
+
+.postAndAdmin {
+   display: flex;
+   margin-bottom: 1rem;
+   font-size: 14px;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.postAndAdmin i {
+   margin-right: 0.5rem;
+   transition: all 0.4s ease;
+}
+
+.foodItemDesc {
+   margin: 10px 0 30px 0;
+   font-size: 14px;
+   line-height: 1.4;
 }
