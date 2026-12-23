@@ -7,6 +7,11 @@ body {
    font-family: 'roboto', sans-serif;
 }
 
+html,
+body {
+   overflow-x: hidden;
+}
+
 section {
    padding: 130px 0;
 }
@@ -590,6 +595,8 @@ h3 {
 
 .bookTableSection .bookTableInputs input {
    width: 100%;
+   min-width: 0;
+   max-width: 100%;
    height: 50px;
    padding: 12px 15px;
    background-color: white;
@@ -598,6 +605,29 @@ h3 {
    font-size: 14px;
    outline: none;
    font-family: 'Roboto', sans-serif;
+   box-sizing: border-box;
+}
+
+.bookTableSection .bookTableInputs input[type="date"],
+.bookTableSection .bookTableInputs input[type="time"] {
+   -webkit-appearance: none;
+   appearance: none;
+   display: block;
+   min-height: 50px;
+}
+
+.bookTableSection .bookTableInputs input::-webkit-date-and-time-value {
+   text-align: left;
+}
+
+@media (max-width: 768px) {
+   .bookTableSection .bookTableInputs input {
+      font-size: 16px;
+   }
+
+   .bookTableSection .bookTableInputs>div {
+      min-width: 0;
+   }
 }
 
 .bookTableSection .bookTableInputs input::placeholder {
